@@ -1,0 +1,12 @@
+node_modules
+.env
+*.json
+!package.json
+!package-lock.json
+*.webp
+*.png
+*.none
+dashboard.js
+dashboard.html
+premium.js
+archive-*
